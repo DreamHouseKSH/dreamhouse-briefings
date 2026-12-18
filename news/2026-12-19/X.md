@@ -3,6 +3,7 @@
 ## 1. 데미스 허사비스 — Google 'Gemini Helium' 전격 공개 (Hydrogen 대체, 1M 컨텍스트·$1.50/$7.50)
 - **게시글:** https://x.com/demishassabis/status/2133966950648643796
 - **날짜:** 2026-12-18 (UTC) / 2026-12-19 (KST)
+- **심층 리서치:** [Gemini Helium의 가격과 Hydrogen 전환](../../research/2026-12-19-gemini-helium.md)
 
 ### 인용
 > "Excited to introduce Gemini Helium! Best-in-class intelligence, super fast & token efficient: it's great for high-volume workloads, parallel subagents, coding & everyday tasks. Rolling out today across @GeminiApp, @Antigravity, & more, enjoy!"
@@ -26,6 +27,7 @@
 ## 2. 알렉산더 왕 — Meta 'Muse Glimmer 1.5' 오픈 모델 공개 (30B·1M 컨텍스트, 32GB 로컬 실행)
 - **게시글:** https://x.com/alexandr_wang/status/2134033542409601057 (스레드 1/3)
 - **날짜:** 2026-12-18 (UTC) / 2026-12-19 (KST)
+- **심층 리서치:** [Muse Glimmer 1.5의 100만 토큰과 32GB 조건](../../research/2026-12-19-muse-glimmer-1-5.md)
 
 ### 인용
 > "🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu."
