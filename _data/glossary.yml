@@ -632,3 +632,17 @@
 - term: AGPLv3
   full: GNU Affero General Public License version 3
   ko: 수정 소프트웨어를 네트워크로 제공할 때의 소스 제공 조건도 포함하는 라이선스
+
+# --- 2026-12-19 X 브리핑 ---
+- { term: "서브에이전트", full: "subagent", ko: "상위 에이전트가 맡긴 하위 작업을 수행하는 작은 AI 에이전트" }
+- { term: "오픈웨이트", full: "open-weight", ko: "모델 가중치를 공개해 누구나 내려받아 쓸 수 있게 한 모델" }
+- { term: "제로샷", full: "zero-shot", ko: "따로 학습·예시 없이 처음 보는 환경에서 바로 해내는 능력" }
+- { term: "휴머노이드", full: "humanoid", ko: "사람처럼 두 발로 걷고 두 손으로 조작하는 로봇" }
+- { term: "Isaac Lab", full: "", ko: "엔비디아의 로봇 학습·시뮬레이션 환경" }
+- { term: "Jetson Thor", full: "", ko: "엔비디아의 로봇 탑재용 임베디드 컴퓨터" }
+- { term: "PPO", full: "Proximal Policy Optimization", ko: "정책을 조금씩 안전하게 바꾸는 강화학습 알고리즘" }
+- { term: "멀티모달", full: "multimodal", ko: "글·이미지·영상 등 여러 형식의 입력을 함께 이해하는 방식" }
+- { term: "하이브리드 암호", full: "hybrid cryptography", ko: "기존 암호와 포스트양자 암호(PQC)를 함께 쓰는 방식" }
+- { term: "루트 오브 트러스트", full: "root of trust", ko: "하드웨어·펌웨어가 신뢰할 수 있는지 판단하는 기준점" }
+- { term: "PQCA", full: "Post-Quantum Cryptography Alliance", ko: "리눅스 재단 산하 포스트양자 암호 전환 연합" }
+- { term: "DFlash-2", full: "", ko: "추측 디코딩에서 초안 토큰을 만드는 모델 계열" }
