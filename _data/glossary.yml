@@ -646,3 +646,14 @@
 - { term: "루트 오브 트러스트", full: "root of trust", ko: "하드웨어·펌웨어가 신뢰할 수 있는지 판단하는 기준점" }
 - { term: "PQCA", full: "Post-Quantum Cryptography Alliance", ko: "리눅스 재단 산하 포스트양자 암호 전환 연합" }
 - { term: "DFlash-2", full: "", ko: "추측 디코딩에서 초안 토큰을 만드는 모델 계열" }
+
+# --- 2026-12-20 X 브리핑 ---
+- { term: "모라벡 역설", full: "Moravec's paradox", ko: "언어·수학처럼 어려워 보이는 과제는 쉽게 해내면서 걷기·설거지처럼 동물도 쉽게 하는 일은 AI가 더 어려워하는 현상" }
+- { term: "월드 모델", full: "world model", ko: "세상의 동작과 결과를 내부적으로 예측하는 모델" }
+- { term: "커널", full: "kernel", ko: "하드웨어에서 직접 도는 핵심 계산 코드" }
+- { term: "루프라인", full: "roofline", ko: "하드웨어의 연산 능력과 메모리 대역폭으로 정해지는 성능 상한 추정 모델" }
+- { term: "프리트레이닝", full: "pretraining", ko: "사전 학습 — 대규모 언어 모델을 대량의 데이터로 처음부터 학습하는 첫 단계" }
+- { term: "토크나이저", full: "tokenizer", ko: "문장을 모델이 다루는 토큰 단위로 나누는 도구" }
+- { term: "EEA", full: "European Economic Area", ko: "유럽경제지역 — 유럽연합과 아이슬란드·리히텐슈타인·노르웨이" }
+- { term: "프롬프트 인젝션", full: "prompt injection", ko: "웹 페이지 등에 심은 지시로 AI가 엉뚱한 일을 하게 만드는 공격" }
+- { term: "ZDR", full: "Zero Data Retention", ko: "제공자가 요청·응답을 보관하지 않는 정책" }
