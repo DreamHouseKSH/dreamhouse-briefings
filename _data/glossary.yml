@@ -657,3 +657,19 @@
 - { term: "EEA", full: "European Economic Area", ko: "유럽경제지역 — 유럽연합과 아이슬란드·리히텐슈타인·노르웨이" }
 - { term: "프롬프트 인젝션", full: "prompt injection", ko: "웹 페이지 등에 심은 지시로 AI가 엉뚱한 일을 하게 만드는 공격" }
 - { term: "ZDR", full: "Zero Data Retention", ko: "제공자가 요청·응답을 보관하지 않는 정책" }
+
+# --- 2026-12-21 X 브리핑 ---
+- { term: "Lean", full: "", ko: "수학 증명의 모든 논리 단계를 컴퓨터가 검사하도록 적는 증명 보조 언어·시스템" }
+- { term: "RSI", full: "Recursive Self-Improvement", ko: "재귀적 자기개선 — AI가 스스로를 개선해 성능을 계속 높이는 것" }
+- { term: "타원곡선", full: "elliptic curve", ko: "y² = x³ + ax + b 꼴의 방정식으로 정의되는 곡선 — 정수론과 암호학의 핵심 대상" }
+- { term: "밀레니엄 문제", full: "Millennium Prize Problems", ko: "클레이수학연구소가 2000년에 지정한 7대 수학 난제(문제당 상금 100만 달러)" }
+- { term: "오토회귀", full: "autoregressive", ko: "앞의 토큰을 보고 다음 토큰을 차례로 생성하는 방식" }
+- { term: "V8", full: "V8 JavaScript engine", ko: "구글 크롬과 Node.js가 쓰는 자바스크립트 엔진" }
+- { term: "리버스 프록시", full: "reverse proxy", ko: "서버 앞에서 요청을 받아 내부 서버로 넘기는 중계 서버(nginx 등)" }
+- { term: "암호 민첩성", full: "crypto agility", ko: "암호 알고리즘을 비교적 쉽게 교체할 수 있는 설계 능력" }
+- { term: "Dockerfile", full: "Dockerfile", ko: "컨테이너 이미지를 만들 일련의 명령을 적은 파일" }
+- { term: "ECC", full: "Elliptic Curve Cryptography", ko: "타원곡선 암호 — 타원곡선 위 점 연산의 어려움을 이용한 공개키 암호 방식" }
+- { term: "Comparator", full: "", ko: "Lean 정의와 증명 결과를 대조해 검증하는 도구" }
+- { term: "프런티어 랩", full: "frontier lab", ko: "최전선 범용 AI 모델을 개발하는 연구소(OpenAI·Anthropic·구글 딥마인드 등)" }
+- { term: "프런티어 모델", full: "frontier model", ko: "최전선 성능의 범용 AI 모델" }
+- { term: "so-so automation", full: "so-so automation", ko: "생산성을 크게 올리지 못하면서 일자리만 대체하는 기술" }
