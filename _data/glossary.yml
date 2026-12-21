@@ -673,3 +673,40 @@
 - { term: "프런티어 랩", full: "frontier lab", ko: "최전선 범용 AI 모델을 개발하는 연구소(OpenAI·Anthropic·구글 딥마인드 등)" }
 - { term: "프런티어 모델", full: "frontier model", ko: "최전선 성능의 범용 AI 모델" }
 - { term: "so-so automation", full: "so-so automation", ko: "생산성을 크게 올리지 못하면서 일자리만 대체하는 기술" }
+
+# --- 2026-12-22 X 브리핑 ---
+- { term: "Voyager", full: "", ko: "오픈AI가 기업·연구기관에 미공개 최전선 AI 역량을 초청제로 제공하는 프로그램" }
+- { term: "GPT-Ada", full: "", ko: "오픈AI가 Voyager 프로그램으로 처음 제공하는 미공개 모델 — 수학자 에이다 러브레이스에서 이름을 딴 것" }
+- { term: "RISC-V", full: "", ko: "누구나 무료로 쓰는 공개 명령어 집합 구조 — 오픈소스 CPU 설계의 기반" }
+- { term: "GDPx", full: "", ko: "SemiAnalysis가 만든 AI의 칩 설계 능력을 평가하는 벤치마크" }
+- { term: "ForecastBench", full: "", ko: "미래 사건의 확률 예측 능력을 평가하는 문제 모음" }
+- { term: "SemiAnalysis", full: "", ko: "반도체·AI 산업을 분석하는 연구·컨설팅 기관" }
+- { term: "Preparedness Framework", full: "Preparedness Framework", ko: "오픈AI가 모델의 위험 역량을 등급으로 평가하는 내부 안전 체계" }
+- { term: "Super Heavy", full: "", ko: "스페이스X 스타십 로켓의 1단 부스터" }
+- { term: "Starship", full: "", ko: "스페이스X의 2단 초대형 재사용 로켓" }
+- { term: "Mechazilla", full: "", ko: "발사탑에 달린 '집게' 팔로 로켓을 공중에서 잡는 회수 장치" }
+- { term: "Starlink V3", full: "", ko: "스타링크 3세대 위성 — V2보다 크고 기당 최대 1테라비트 용량을 더하는 위성" }
+- { term: "LEO", full: "Low Earth Orbit", ko: "저지구 궤도 — 지상 약 160~2,000km 높이의 궤도" }
+- { term: "디오빗", full: "deorbit", ko: "궤도를 벗어나 대기권으로 들어가기 위한 감속 연소" }
+- { term: "열차폐", full: "heat shield", ko: "재진입 때의 고열로부터 우주선을 막아 주는 보호층" }
+- { term: "부스트백", full: "boostback burn", ko: "발사장으로 되돌아오기 위해 1단 엔진을 역방향으로 다시 켜는 연소" }
+- { term: "트럼프 계좌", full: "Trump Accounts", ko: "미국 아동용 세제 혜택 투자 계좌(530A) — 18세 미만 미국 어린이에게 자동 개설" }
+- { term: "Muse", full: "", ko: "메타의 개인 AI 에이전트 — 목표·일정·앱을 연결해 일을 대신 처리" }
+- { term: "Muse Network", full: "", ko: "서로 신뢰하는 사람의 Muse끼리 직접 대화해 약속을 조율하는 메타의 기능" }
+- { term: "lethal trifecta", full: "lethal trifecta", ko: "치명적 3요소 — 사적 데이터 접근·신뢰할 수 없는 콘텐츠 노출·외부 통신 능력이 겹치는 상태" }
+- { term: "종단간 암호화", full: "end-to-end encryption", ko: "보내는 쪽과 받는 쪽에서만 풀 수 있게 중간에서 내용을 볼 수 없게 하는 암호화" }
+- { term: "포스트양자 암호", full: "post-quantum cryptography", ko: "미래 양자컴퓨터의 공격을 견디도록 설계한 암호" }
+- { term: "SHA-256", full: "Secure Hash Algorithm 256-bit", ko: "데이터가 바뀌지 않았는지 확인하는 256비트 해시 함수" }
+- { term: "스마트 컨트랙트", full: "smart contract", ko: "블록체인 위에 코드로 적어 조건이 맞으면 자동 실행되는 계약" }
+- { term: "버그 바운티", full: "bug bounty", ko: "취약점을 신고한 사람에게 포상금을 주는 제도" }
+- { term: "A2A", full: "Agent-to-Agent", ko: "에이전트 간 — AI 에이전트끼리 직접 주고받으며 일을 처리하는 방식" }
+- { term: "규제 포획", full: "regulatory capture", ko: "규제 기관이 감독 대상 업계의 이익에 사로잡히는 현상" }
+- { term: "반독점", full: "antitrust", ko: "시장 독점·담합을 막기 위한 경쟁법 체계" }
+- { term: "Hugging Face", full: "", ko: "모델·데이터셋을 공유하는 오픈소스 AI 플랫폼" }
+- { term: "DOJ", full: "Department of Justice", ko: "미국 법무부" }
+- { term: "TRACE 법안", full: "TRACE Act", ko: "미국 하원에 발의된 오픈 모델 다운로드자의 신원 기록 요구 법안(H.R. 11301)" }
+- { term: "skills.sh", full: "", ko: "Vercel이 운영하는 AI 코딩 에이전트용 '스킬'(지침 묶음) 공개 디렉터리" }
+- { term: "SKILL.md", full: "", ko: "코딩 에이전트가 읽고 실행하는 스킬 지침 마크다운 파일" }
+- { term: "인포스테일러", full: "infostealer", ko: "브라우저 비밀번호·쿠키·지갑 데이터 등을 훔쳐 가는 악성코드" }
+- { term: "surge.sh", full: "", ko: "정적 웹사이트를 무료로 올려 주는 호스팅 서비스" }
+- { term: "리더보드", full: "leaderboard", ko: "설치 수 등으로 순위를 매기는 목록" }
