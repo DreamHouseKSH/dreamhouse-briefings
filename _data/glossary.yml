@@ -710,3 +710,25 @@
 - { term: "인포스테일러", full: "infostealer", ko: "브라우저 비밀번호·쿠키·지갑 데이터 등을 훔쳐 가는 악성코드" }
 - { term: "surge.sh", full: "", ko: "정적 웹사이트를 무료로 올려 주는 호스팅 서비스" }
 - { term: "리더보드", full: "leaderboard", ko: "설치 수 등으로 순위를 매기는 목록" }
+
+# --- 2026-12-23 X 브리핑 ---
+- { term: "루프드", full: "looped model", ko: "같은 레이어 블록을 토큰마다 여러 번 반복 통과시켜 추론 연산을 늘리는 신경망 구조" }
+- { term: "오비터", full: "orbiter", ko: "발사체의 궤도 비행 부분(우주선)" }
+- { term: "Ship 43", full: "", ko: "스타십 16차 비행의 2단 우주선" }
+- { term: "교사 모델", full: "teacher model", ko: "작은 모델을 가르치고 평가하도록 따로 학습시키는 대형 모델" }
+- { term: "RL 평가자", full: "RL evaluator", ko: "강화학습에서 다른 모델의 답을 채점해 보상 신호를 주는 모델" }
+- { term: "증류", full: "distillation", ko: "큰 교사 모델의 출력·추론을 작은 학생 모델이 배우게 해 성능을 옮기는 기법" }
+- { term: "Artificial Analysis", full: "", ko: "AI 모델의 성능과 가격을 비교하는 평가 사이트" }
+- { term: "Daybreak for Cryptography", full: "", ko: "오픈AI가 승인된 암호 연구자에게 세이프가드를 일부 완화한 모델 접근을 주려는 신뢰 접근 파일럿" }
+- { term: "Daybreak Blue", full: "", ko: "승인된 방어 보안 작업자를 위해 일반 모델의 사이버 보안 거절을 줄여 주는 오픈AI 프로그램" }
+- { term: "신뢰 접근", full: "trusted access", ko: "심사를 통과한 연구자·조직에게만 제한적으로 AI 모델을 개방하는 방식" }
+- { term: "engagement farming", full: "engagement farming", ko: "조회·반응 수를 노리고 자극적인 글로 관심을 끌어모으는 행태" }
+- { term: "privacy waiver", full: "privacy waiver", ko: "트럼프 계좌를 받기 위해 자녀 정보를 계좌 관리·검증 기관에 공유하는 데 동의하는 절차" }
+- { term: "declaude", full: "", ko: "'Claude를 버리자' — Anthropic의 연구 제한 발표 뒤 퍼진 계정 해지 캠페인" }
+- { term: "ONCD", full: "Office of the National Cyber Director", ko: "미국 국가 사이버 총괄실 — 백악관의 사이버 정책 조정 기구" }
+- { term: "NYT", full: "The New York Times", ko: "미국 일간지 뉴욕타임스" }
+- { term: "SSN", full: "Social Security Number", ko: "미국 사회보장번호 — 세금·복지·계좌 개설에 쓰는 9자리 신분 번호" }
+- { term: "CDC", full: "Centers for Disease Control and Prevention", ko: "미국 질병통제예방센터" }
+- { term: "FDA", full: "Food and Drug Administration", ko: "미국 식품의약국" }
+- { term: "페이즈드어레이", full: "phased array", ko: "여러 안테나 소자의 위상을 맞춰 전파 방향을 전자적으로 조종하는 배열 안테나" }
+- { term: "테라비트", full: "terabit", ko: "1초에 1조 비트를 전송하는 통신 용량 단위" }
