@@ -732,3 +732,21 @@
 - { term: "FDA", full: "Food and Drug Administration", ko: "미국 식품의약국" }
 - { term: "페이즈드어레이", full: "phased array", ko: "여러 안테나 소자의 위상을 맞춰 전파 방향을 전자적으로 조종하는 배열 안테나" }
 - { term: "테라비트", full: "terabit", ko: "1초에 1조 비트를 전송하는 통신 용량 단위" }
+
+# --- 2026-12-24 X 브리핑 ---
+- { term: "PMAX", full: "Predictability Maximization", ko: "예측성 최대화 — 슈미트후버가 1992년에 제안한, 두 신경망 표현의 상호 예측성을 높이는 비지도 학습 방식" }
+- { term: "ICA", full: "Independent Component Analysis", ko: "독립 성분 분석 — 섞인 신호에서 서로 독립적인 성분을 찾아내는 방법" }
+- { term: "표현 붕괴", full: "representation collapse", ko: "자기지도 학습에서 인코더가 입력을 구별하지 못하고 같은 표현만 내놓는 현상" }
+- { term: "Barlow Twins", full: "", ko: "표현 벡터 성분 간 중복을 줄여 표현 붕괴를 막는 자기지도 학습 기법" }
+- { term: "VICReg", full: "Variance-Invariance-Covariance Regularization", ko: "분산·불변성·공분산 정규화로 표현 붕괴를 막는 자기지도 학습 기법" }
+- { term: "세이프티 케이스", full: "safety case", ko: "안전 사례 — 시스템이 충분히 안전하다는 주장을 근거와 함께 문서화한 것" }
+- { term: "SI Force", full: "Super Intelligence Force", ko: "백악관의 초지능(AI) 정책 조정 태스크포스 — 트럼프 행정부는 AI를 '초지능(SI)'이라 부른다" }
+- { term: "NHTSA", full: "National Highway Traffic Safety Administration", ko: "미국 고속도로교통안전청 — 자동차 안전 기준과 조사를 담당하는 연방 기관" }
+- { term: "Cybercab", full: "", ko: "테슬라의 핸들·페달 없는 2인승 자율주행 로보택시" }
+- { term: "FSD", full: "Full Self-Driving", ko: "테슬라의 자율주행 소프트웨어" }
+- { term: "로보택시", full: "robotaxi", ko: "운전자 없이 손님을 태우고 스스로 달리는 자율주행 차량" }
+- { term: "530A", full: "Section 530A", ko: "미국 세법 530A조 — 트럼프 계좌(아동용 세제 혜택 투자 계좌)의 근거 조항" }
+- { term: "401k", full: "401(k)", ko: "미국 직장인 퇴직연금 계좌 — 고용주 매칭 납입이 흔하다" }
+- { term: "EMAG", full: "", ko: "독일 잘라흐의 공작기계·제조 시스템 업체" }
+- { term: "Optimus", full: "", ko: "테슬라의 휴머노이드 로봇" }
+- { term: "Bundeskartellamt", full: "", ko: "독일 연방카르텔청 — 기업 결합을 심사하는 독일 경쟁 당국" }
