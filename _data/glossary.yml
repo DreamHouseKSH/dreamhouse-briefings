@@ -750,3 +750,13 @@
 - { term: "EMAG", full: "", ko: "독일 잘라흐의 공작기계·제조 시스템 업체" }
 - { term: "Optimus", full: "", ko: "테슬라의 휴머노이드 로봇" }
 - { term: "Bundeskartellamt", full: "", ko: "독일 연방카르텔청 — 기업 결합을 심사하는 독일 경쟁 당국" }
+
+# --- 2026-12-25 X 브리핑 ---
+- { term: "MedGemma", full: "", ko: "구글의 의료 영상 멀티모달 모델 계열 — 이 논문에서는 4개 영상 데이터셋을 묶은 평가 묶음" }
+- { term: "arXiv", full: "", ko: "컴퓨터과학·물리학 논문을 동료 검토 전에 공개하는 사전 공개 서버" }
+- { term: "EA", full: "Effective Altruism", ko: "유효 이타주의 — 근거와 기대값으로 가장 큰 선을 추구하는 철학·운동" }
+- { term: "AOF", full: "Agentic Offensive Framework", ko: "공격용 AI 에이전트 공격 틀 — 여러 에이전트에게 공격 작업을 맡기도록 묶은 체계" }
+- { term: "tRNA", full: "transfer RNA", ko: "전달 RNA — 단백질 합성 때 유전 정보에 맞는 아미노산을 운반하는 분자" }
+- { term: "다운 라운드", full: "down round", ko: "새 투자를 받을 때 기존 기업가치보다 낮은 가치로 평가받는 투자 라운드" }
+- { term: "파딜라", full: "Padilla", ko: "빅 쇼트 투자자들이 부르는 '낮은 확률·높은 확신' 시나리오" }
+- { term: "언루프드", full: "unlooped", ko: "루프드와 달리 레이어 블록을 한 번만 통과시키는 일반적인 모델 구조" }
