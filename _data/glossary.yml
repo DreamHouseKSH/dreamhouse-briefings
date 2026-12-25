@@ -760,3 +760,22 @@
 - { term: "다운 라운드", full: "down round", ko: "새 투자를 받을 때 기존 기업가치보다 낮은 가치로 평가받는 투자 라운드" }
 - { term: "파딜라", full: "Padilla", ko: "빅 쇼트 투자자들이 부르는 '낮은 확률·높은 확신' 시나리오" }
 - { term: "언루프드", full: "unlooped", ko: "루프드와 달리 레이어 블록을 한 번만 통과시키는 일반적인 모델 구조" }
+
+# --- 2026-12-26 X 브리핑 ---
+- { term: "GB300", full: "", ko: "엔비디아 블랙웰 울트라(Blackwell Ultra) 세대 AI 가속기 — GB300 NVL72 랙 단위로 흔히 언급" }
+- { term: "JAX", full: "", ko: "구글의 파이썬 수치연산·머신러닝 컴파일 프레임워크 — 대규모 모델 학습에 널리 쓰임" }
+- { term: "FLOPs", full: "Floating Point Operations", ko: "부동소수점 연산 — 모델 학습에 든 총 계산량" }
+- { term: "MFU", full: "Model FLOPs Utilization", ko: "모델 플롭스 활용률 — GPU 이론 성능 대비 실제 모델 연산에 쓰인 비율" }
+- { term: "NVLink", full: "", ko: "엔비디아 GPU 사이를 잇는 고속 연결 기술" }
+- { term: "straggler GPU", full: "straggler GPU", ko: "대규모 학습에서 유독 느려 전체 동기화를 끌어내리는 GPU" }
+- { term: "iso-intelligence", full: "iso-intelligence", ko: "성능 수준을 같게 맞춘 '동일 지능' — 머스크가 쓴 표현" }
+- { term: "마이크로VM", full: "microVM", ko: "작은 가상머신 단위의 격리 경계 — 컨테이너보다 강한 격리" }
+- { term: "V8 아이솔레이트", full: "V8 isolate", ko: "크롬 V8 자바스크립트 엔진의 격리 실행 단위" }
+- { term: "Cloud Run", full: "Google Cloud Run", ko: "구글 클라우드의 컨테이너 서버리스 실행 서비스" }
+- { term: "AI Studio Build", full: "Google AI Studio Build", ko: "구글 AI 스튜디오에서 프롬프트로 풀스택 앱을 만들어 바로 배포하는 기능" }
+- { term: "go-live", full: "go-live", ko: "빌드가 끝난 뒤 실제로 서비스에 반영되기까지 걸리는 시간" }
+- { term: "p95", full: "95th percentile", ko: "상위 5% 최악값의 경계 — 꼬리 지연 시간 지표" }
+- { term: "p99", full: "99th percentile", ko: "상위 1% 최악값의 경계 — 꼬리 지연 시간 지표" }
+- { term: "right to shelter", full: "right to shelter", ko: "뉴욕시가 모든 무숙자에게 쉼터를 제공해야 한다는 법원 판결에 기반한 권리" }
+- { term: "CityFHEPS", full: "City Fighting Homelessness and Eviction Prevention Supplement", ko: "뉴욕시의 임대 보조금 — 쉼터 입소 예방과 퇴거 방지용" }
+- { term: "MMR", full: "Mayor's Management Report", ko: "뉴욕시의 연간 기관 성과·예산 관리보고서" }
