@@ -790,3 +790,15 @@
 - { term: "동료심사", full: "peer review", ko: "학술지가 논문을 싣기 전 같은 분야 전문가에게 검토를 맡기는 절차" }
 - { term: "시스플라틴", full: "cisplatin", ko: "난소암 등에 쓰는 백금 계열 항암제" }
 - { term: "샴 네트워크", full: "Siamese network", ko: "같은 신경망을 두 입력에 공유해 두 입력이 같은지 비교하는 구조" }
+
+# --- 2026-12-28 X 브리핑 ---
+- { term: "인사이더 리스크", full: "insider risk", ko: "조직 내부자가 실수·악용·침해로 피해를 줄 수 있는 위험 — 여기선 AI 에이전트에 적용" }
+- { term: "S&P 500", full: "Standard & Poor's 500", ko: "미국 대형주 500개 기업을 담은 주가지수" }
+- { term: "FTC", full: "Federal Trade Commission", ko: "미국 연방거래위원회 — 소비자 보호·반독점 감독 기관" }
+- { term: "AGI", full: "Artificial General Intelligence", ko: "범용 인공지능 — 사람처럼 폭넓은 과제를 해내는 AI" }
+- { term: "RLHF", full: "Reinforcement Learning from Human Feedback", ko: "사람의 피드백으로 보상 모델을 만들어 강화학습하는 정렬 기법" }
+- { term: "DM", full: "Direct Message", ko: "X·SNS의 비공개 1:1 메시지" }
+- { term: "CNN", full: "Convolutional Neural Network", ko: "합성곱 신경망 — 이미지 인식의 기초가 된 신경망 구조" }
+- { term: "확률적 앵무새", full: "stochastic parrot", ko: "LLM은 의미를 이해하지 못한 채 확률적으로 단어를 이어 붙일 뿐이라는 비유" }
+- { term: "SpaceXSI", full: "SpaceX Super Intelligence", ko: "2026년 2월 스페이스X에 인수된 xAI를 잇는 스페이스X의 AI 부문" }
+- { term: "SPCX", full: "Space Exploration Technologies Corp.", ko: "나스닥에 상장된 스페이스X의 종목 코드" }
