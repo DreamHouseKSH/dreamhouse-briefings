@@ -802,3 +802,23 @@
 - { term: "확률적 앵무새", full: "stochastic parrot", ko: "LLM은 의미를 이해하지 못한 채 확률적으로 단어를 이어 붙일 뿐이라는 비유" }
 - { term: "SpaceXSI", full: "SpaceX Super Intelligence", ko: "2026년 2월 스페이스X에 인수된 xAI를 잇는 스페이스X의 AI 부문" }
 - { term: "SPCX", full: "Space Exploration Technologies Corp.", ko: "나스닥에 상장된 스페이스X의 종목 코드" }
+
+# --- 2026-12-29 X 브리핑 ---
+- { term: "SI", full: "Super Intelligence", ko: "미국 연방정부가 행정명령 14434로 'AI' 대신 공식 문서에 쓰도록 한 용어" }
+- { term: "HHS", full: "Department of Health and Human Services", ko: "미국 보건복지부 — NIH를 관할하는 연방 부처" }
+- { term: "ORI", full: "Office of Research Integrity", ko: "미국 HHS 산하 연구진실성 사무국 — 연구 부정행위 의혹을 조사하는 기관" }
+- { term: "PNAS", full: "Proceedings of the National Academy of Sciences", ko: "미국 국립과학원 회보 — 미국 국립과학원이 발행하는 종합 과학 학술지" }
+- { term: "V-JEPA", full: "Video Joint Embedding Predictive Architecture", ko: "영상용 JEPA — 영상의 잠재 표현을 예측하며 물리 직관을 익히는 비생성 모델" }
+- { term: "I-JEPA", full: "Image Joint Embedding Predictive Architecture", ko: "이미지용 JEPA — 가린 이미지 조각을 잠재 공간에서 예측하는 자기지도 모델" }
+- { term: "AI Gateway", full: "", ko: "Vercel이 여러 AI 모델 제공사를 하나의 API로 중계하는 서비스" }
+- { term: "Auto Routing", full: "", ko: "Vercel AI Gateway가 요청 난이도를 매겨 알맞은 모델을 자동으로 고르는 기능" }
+- { term: "BYOK", full: "Bring Your Own Key", ko: "고객이 자기 API 키를 가져와 쓰는 방식" }
+- { term: "프롬프트 캐시", full: "prompt cache", ko: "같은 대화 앞부분의 계산 결과를 저장해 두고 다시 쓰는 것 — 모델을 바꾸면 깨져 비용이 늘어난다" }
+- { term: "세션 고정", full: "session affinity", ko: "같은 대화를 같은 모델·제공사에 계속 붙여 두는 것" }
+- { term: "FAA", full: "Federal Aviation Administration", ko: "미국 연방항공청 — 발사·항공 허가를 담당" }
+- { term: "FAIR", full: "Facebook AI Research", ko: "메타의 AI 기초 연구 조직" }
+- { term: "재현성", full: "reproducibility", ko: "다른 연구자가 같은 방법으로 다시 해도 같은 결과가 나오는 성질" }
+- { term: "PMC", full: "PubMed Central", ko: "미국 국립의학도서관이 운영하는 생의학 논문 공개 아카이브" }
+- { term: "MAE", full: "Masked Autoencoder", ko: "이미지 조각을 가리고 픽셀 단위로 복원하며 학습하는 자기지도 모델" }
+- { term: "CLEVR", full: "Compositional Language and Elementary Visual Reasoning", ko: "도형·물체의 관계를 묻는 합성 이미지 추론 벤치마크" }
+- { term: "GCAT", full: "General Catalog of Artificial Space Objects", ko: "발사체·인공위성 등 우주물체를 추적하는 공개 카탈로그" }
