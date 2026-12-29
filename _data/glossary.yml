@@ -822,3 +822,18 @@
 - { term: "MAE", full: "Masked Autoencoder", ko: "이미지 조각을 가리고 픽셀 단위로 복원하며 학습하는 자기지도 모델" }
 - { term: "CLEVR", full: "Compositional Language and Elementary Visual Reasoning", ko: "도형·물체의 관계를 묻는 합성 이미지 추론 벤치마크" }
 - { term: "GCAT", full: "General Catalog of Artificial Space Objects", ko: "발사체·인공위성 등 우주물체를 추적하는 공개 카탈로그" }
+
+# --- 2026-12-30 X 브리핑 ---
+- { term: "FCC", full: "Federal Communications Commission", ko: "미국 연방통신위원회 — 통신·주파수·위성 면허를 관할하는 규제기관" }
+- { term: "Lunarlink", full: "", ko: "스페이스X가 FCC에 신청한 달·지구-달 통신 위성망 — 달 궤도 288기와 지구-달 공간 317기" }
+- { term: "PNT", full: "Positioning, Navigation, and Timing", ko: "위치·항법·시각 서비스 — GPS처럼 위치와 시각을 알려 주는 기능" }
+- { term: "TT&C", full: "Telemetry, Tracking, and Command", ko: "위성 원격측정·추적·명령 — 지상에서 위성 상태를 받고 제어하는 통신" }
+- { term: "ILRS", full: "International Lunar Research Station", ko: "중국·러시아가 추진하는 국제 달 연구기지" }
+- { term: "LRM", full: "Large Reasoning Model", ko: "대형 추론 모델 — 답하기 전에 추론 과정을 거치는 모델" }
+- { term: "ARC-AGI", full: "Abstraction and Reasoning Corpus for Artificial General Intelligence", ko: "처음 보는 추상 퍼즐로 일반화 능력을 재는 벤치마크" }
+- { term: "상징적 학습", full: "symbolic learning", ko: "코드·규칙 같은 상징 표현을 학습하는 방식 — 숄레가 딥러닝의 대체로 지목" }
+- { term: "신경-상징", full: "neurosymbolic", ko: "신경망과 상징적 추론을 결합하는 접근" }
+- { term: "과제당 비용", full: "cost per task", ko: "한 과제를 성공적으로 끝내는 데 드는 총비용 — 토큰 단가에 토큰 소모·재시도를 곱한 것" }
+- { term: "AMA", full: "American Medical Association", ko: "미국의사협회" }
+- { term: "ACP", full: "American College of Physicians", ko: "미국내과의사협회" }
+- { term: "Keras", full: "", ko: "파이썬 딥러닝 라이브러리 — 숄레가 만든 딥러닝 모델 작성 도구" }
