@@ -837,3 +837,15 @@
 - { term: "AMA", full: "American Medical Association", ko: "미국의사협회" }
 - { term: "ACP", full: "American College of Physicians", ko: "미국내과의사협회" }
 - { term: "Keras", full: "", ko: "파이썬 딥러닝 라이브러리 — 숄레가 만든 딥러닝 모델 작성 도구" }
+
+# --- 2026-12-31 X 브리핑 ---
+- { term: "CAO", full: "Chief AI Officer", ko: "최고AI책임자 — 기업의 AI 전략을 총괄하는 임원" }
+- { term: "Gentoo", full: "", ko: "리눅스 배포판 — 패키지를 소스에서 직접 컴파일해 맞추는 방식" }
+- { term: "Portage", full: "", ko: "젠투의 패키지 관리자 — 컴파일 옵션을 골라 설치" }
+- { term: "SLSA", full: "Supply-chain Levels for Software Artifacts", ko: "소프트웨어 빌드 출처를 기록·검증하는 공급망 보안 규격" }
+- { term: "Bell Labs", full: "", ko: "벨 연구소 — AT&T의 옛 연구소, 트랜지스터·정보이론 등이 나온 곳" }
+- { term: "AMI Labs", full: "", ko: "르쿤이 이끄는 파리 기반 AI 스타트업" }
+- { term: "Greenoaks", full: "", ko: "왕의 사석 발언이 있던 행사를 주최한 벤처캐피털" }
+- { term: "Blackbox AI", full: "", ko: "여러 AI 모델에 암호화된 접근을 제공하는 제3자 서비스" }
+- { term: "Grok Bot", full: "", ko: "스페이스X의 AI 어시스턴트 — Grok 기반으로 이슈·PR 분류 등 수행" }
+- { term: "Grok Build", full: "", ko: "스페이스X의 코딩 도구(구 Cursor)" }
