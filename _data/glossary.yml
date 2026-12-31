@@ -849,3 +849,18 @@
 - { term: "Blackbox AI", full: "", ko: "여러 AI 모델에 암호화된 접근을 제공하는 제3자 서비스" }
 - { term: "Grok Bot", full: "", ko: "스페이스X의 AI 어시스턴트 — Grok 기반으로 이슈·PR 분류 등 수행" }
 - { term: "Grok Build", full: "", ko: "스페이스X의 코딩 도구(구 Cursor)" }
+
+# --- 2027-01-01 X 브리핑 ---
+- { term: "MDASH", full: "", ko: "마이크로소프트의 에이전틱 취약점 탐색 시스템 — MAI Cyber 모델을 얹어 취약점을 찾는다" }
+- { term: "GNC", full: "Guidance, Navigation, and Control", ko: "유도·항법·제어 — 로켓·항공기의 궤적과 자세를 제어하는 기술" }
+- { term: "CyberWarBench", full: "", ko: "AI 공격자와 방어자의 추론 비용 차이를 비교한 연구·평가" }
+- { term: "TeslaBench", full: "", ko: "테슬라 임베디드 차량·옵티머스 소프트웨어 작업 능력을 재는 SpaceXSI 자체 벤치마크" }
+- { term: "CodeBench 4.1", full: "", ko: "에이전트 코딩 능력을 재는 벤치마크(4.1 버전)" }
+- { term: "SWE-Marathon v1.2", full: "", ko: "장시간 이어지는 소프트웨어 엔지니어링 과제를 재는 벤치마크" }
+- { term: "Terminal-Bench 4.1", full: "", ko: "터미널 환경에서의 에이전트 작업 능력을 재는 벤치마크(4.1 버전)" }
+- { term: "HLE-Diamond", full: "Humanity's Last Exam - Diamond", ko: "인류 최후의 시험(HLE)의 최난도 문제 세트" }
+- { term: "AA-Briefcase v1.1", full: "Artificial Analysis Briefcase", ko: "Artificial Analysis의 지식 노동 에이전트 평가(1.1 버전)" }
+- { term: "Mooth", full: "", ko: "ChatGPT 데스크톱의 로컬 코드 업로드 문제를 재현한 보안 업체" }
+- { term: "Sift Science", full: "", ko: "부정거래·사기 탐지 업체 — Claude Desktop이 불러온 제3자 추적기로 지목됐다" }
+- { term: "Codex", full: "", ko: "OpenAI의 AI 코딩 에이전트(데스크톱 앱·CLI)" }
+- { term: "OpenClaw", full: "", ko: "피터 스타인버거가 만든 오픈소스 AI 에이전트 — 여러 모델을 하네스로 연결해 쓴다" }
