@@ -864,3 +864,12 @@
 - { term: "Sift Science", full: "", ko: "부정거래·사기 탐지 업체 — Claude Desktop이 불러온 제3자 추적기로 지목됐다" }
 - { term: "Codex", full: "", ko: "OpenAI의 AI 코딩 에이전트(데스크톱 앱·CLI)" }
 - { term: "OpenClaw", full: "", ko: "피터 스타인버거가 만든 오픈소스 AI 에이전트 — 여러 모델을 하네스로 연결해 쓴다" }
+
+# --- 2027-01-02 X 브리핑 ---
+- { term: "Umber Finch", full: "", ko: "앤트로픽이 Claude Desktop에 넣은 부정거래 방지 테스트 모듈 — 기기 정보를 수집해 논란이 됐다" }
+- { term: "Sift", full: "", ko: "부정거래·사기 탐지 업체(구 Sift Science) — Claude의 채팅 제목·위치 데이터가 전송됐다" }
+- { term: "TPM", full: "Trusted Platform Module", ko: "컴퓨터 메인보드에 붙은 보안 칩 — 기기 고유 키를 보관한다" }
+- { term: "tokenmaxxing", full: "", ko: "토큰을 최대한 많이 써서 성능을 짜내는 것 — 라우흐는 '토큰 아끼기'가 오히려 위험이 될 것이라 했다" }
+- { term: "Ndea", full: "", ko: "숄레가 설립한 AI 스타트업 — 딥러닝 대신 상징적 학습·프로그램 합성을 연구" }
+- { term: "AI4", full: "", ko: "테슬라가 자율주행·로봇에 쓰는 자체 추론 칩" }
+- { term: "WebGL", full: "Web Graphics Library", ko: "웹 브라우저에서 GPU로 3D·그래픽을 그리는 표준 기술" }
